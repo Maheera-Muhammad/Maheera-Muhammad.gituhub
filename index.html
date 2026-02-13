@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stylish Stitching - Designer Wear</title>
+    <style>
+        /* ===== Pure White & Blue Theme ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #e6f0ff 0%, #ffffff 100%);
+            color: #1e3a5f;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header - Pure White with Blue Border */
+        .header {
+    background-color: #ffffff;
+    padding: 15px 30px;
+    border-radius: 60px;
+    box-shadow: 0 10px 25px rgba(30, 58, 95, 0.1);
+    margin-bottom: 30px;
+    border: 3px solid #1e3a5f;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    flex-wrap: wrap;
+    gap: 20px;  
+}
+
+/* Logo as Image */
+.logo-img {
+    height: 70px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* Backup text logo */
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    text-align: center;  
+}
+.logo-text .main {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #1e3a5f;
+    line-height: 1.2;
+}
+.logo-text .sub {
+    font-size: 0.9rem;
+    color: #1e3a5f;
+    letter-spacing: 2px;
+}
+
+        /* All Cards White with Blue Borders */
+        .card {
+            background: white;
+            border-radius: 30px;
+            padding: 30px;
+            box-shadow: 0 15px 25px rgba(30, 58, 95, 0.1);
+            border: 2px solid #1e3a5f;
+            margin-bottom: 25px;
+        }
+
+        h2 {
+            color: #1e3a5f;
+            border-left: 8px solid #1e3a5f;
+            padding-left: 20px;
+            margin: 30px 0 25px;
+            font-size: 2rem;
+        }
+
+        h3 {
+            color: #1e3a5f;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        .btn {
+            background-color: #1e3a5f;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 40px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            border: 2px solid #1e3a5f;
+            margin: 5px;
+        }
+
+        .btn:hover {
+            background-color: white;
+            color: #1e3a5f;
+        }
+
+        .btn-outline {
+            background: white;
+            color: #1e3a5f;
+        }
+
+        #loginSection {
+            max-width: 400px;
+            margin: 50px auto;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+        }
+
+        .input-group label {
+            display: block;
+            color: #1e3a5f;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .input-group input, 
+        .input-group textarea,
+        .input-group select {
+            width: 100%;
+            padding: 12px 20px;
+            border: 2px solid #1e3a5f;
+            border-radius: 30px;
+            font-size: 1rem;
+            outline: none;
+            background: white;
+        }
+
+        .input-group select {
+            cursor: pointer;
+        }
+
+        .input-group select:hover {
+            background: #e6f0ff;
+        }
+
+        .input-group input:focus,
+        .input-group select:focus,
+        .input-group textarea:focus {
+            box-shadow: 0 0 0 3px rgba(30, 58, 95, 0.2);
+        }
+
+        .options-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin: 40px 0;
+        }
+
+        .option-box {
+            background: white;
+            border: 3px solid #1e3a5f;
+            border-radius: 30px;
+            padding: 30px 50px;
+            text-align: center;
+            cursor: pointer;
+            transition: 0.3s;
+            min-width: 250px;
+        }
+
+        .option-box:hover {
+            background: #1e3a5f;
+            color: white;
+        }
+
+        .option-box:hover h3 {
+            color: white;
+        }
+
+        .main-categories {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .main-cat-card {
+            background: white;
+            border: 3px solid #1e3a5f;
+            border-radius: 30px;
+            padding: 25px;
+            text-align: center;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .main-cat-card:hover {
+            background: #1e3a5f;
+            color: white;
+        }
+
+        .main-cat-card:hover h3 {
+            color: white;
+        }
+
+        .count-badge {
+            background: #1e3a5f;
+            color: white;
+            border-radius: 50px;
+            padding: 5px 15px;
+            display: inline-block;
+            margin-top: 10px;
+            font-size: 0.9rem;
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .category-card {
+            background: white;
+            border: 2px solid #1e3a5f;
+            border-radius: 25px;
+            padding: 20px;
+            transition: 0.3s;
+        }
+
+        .category-card:hover {
+            box-shadow: 0 10px 25px rgba(30, 58, 95, 0.2);
+        }
+
+        .product-img {
+            width: 100%;
+            height: 180px;
+            background: #e6f0ff;
+            border-radius: 20px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #1e3a5f;
+            border: 2px dashed #1e3a5f;
+            font-weight: bold;
+            overflow: hidden;
+        }
+
+        .product-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+
+        .price {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #1e3a5f;
+            margin: 10px 0;
+        }
+
+        .size-options {
+            display: flex;
+            gap: 8px;
+            margin: 10px 0;
+            flex-wrap: wrap;
+        }
+
+        .size-badge {
+            background: #e6f0ff;
+            border: 1px solid #1e3a5f;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .size-badge:hover {
+            background: #1e3a5f;
+            color: white;
+        }
+
+        .size-badge.selected {
+            background: #1e3a5f;
+            color: white;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        .modal-content {
+            background: white;
+            padding: 40px;
+            border-radius: 40px;
+            max-width: 500px;
+            width: 90%;
+            border: 4px solid #1e3a5f;
+        }
+
+        .online-methods {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 15px 0;
+        }
+
+        .online-method-btn {
+            background: white;
+            border: 2px solid #1e3a5f;
+            padding: 10px 20px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .online-method-btn:hover {
+            background: #1e3a5f;
+            color: white;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .nav-buttons {
+            display: flex;
+            gap: 10px;
+            justify-content: flex-end;
+            margin-bottom: 20px;
+        }
+
+        .back-btn {
+            background: transparent;
+            color: #1e3a5f;
+        }
+
+        .info-box {
+            background: #e6f0ff;
+            padding: 25px;
+            border-radius: 30px;
+            border: 2px solid #1e3a5f;
+        }
+
+        /* Help Centre Styles */
+        .help-centre {
+            background: white;
+            border: 3px solid #1e3a5f;
+            border-radius: 30px;
+            padding: 30px;
+            margin-top: 40px;
+        }
+
+        .search-results {
+            margin-top: 10px;
+            max-height: 200px;
+            overflow-y: auto;
+            border: 2px solid #1e3a5f;
+            border-radius: 20px;
+            display: none;
+            background: white;
+        }
+
+        .search-results.show {
+            display: block;
+        }
+
+        .search-result-item {
+            padding: 12px 20px;
+            border-bottom: 1px solid #e6f0ff;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .search-result-item:hover {
+            background: #1e3a5f;
+            color: white;
+        }
+
+        .search-result-item:last-child {
+            border-bottom: none;
+        }
+
+        .solution-box {
+            background: #e6f0ff;
+            padding: 20px;
+            border-radius: 20px;
+            margin-top: 20px;
+            border-left: 5px solid #1e3a5f;
+            animation: slideIn 0.3s ease;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .required {
+            color: #1e3a5f;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container" id="app">
+        <!-- Login Section -->
+        <div id="loginSection" class="card">
+            <h2 style="text-align: center; border-left: none;">STYLISH STITCHING</h2>
+            <p style="text-align: center; margin-bottom: 20px;">fashion Store</p>
+            <h2>Login to Your Account</h2>
+            <div class="input-group">
+                <label>Username</label>
+                <input type="text" id="username" placeholder="Enter username (any)">
+            </div>
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" id="password" placeholder="Enter password (any)">
+            </div>
+            <button class="btn" onclick="login()">Login</button>
+            <p style="margin-top: 15px; color: #666;">*Demo: Use any username/password</p>
+        </div>
+
+        <!-- Main Dashboard -->
+        <div id="mainApp" class="hidden">
+            <div class="nav-buttons">
+                <button class="btn back-btn" onclick="logout()">Logout</button>
+            </div>
+           <div class="header">
+    <!-- Logo Image -->
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWGMPsZg67L5i-XyZlXtz1BmketSPW47paFg&s" 
+         alt="Stylish Stitching Logo" 
+         class="logo-img" 
+         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+    
+            <!-- Text Logo (Image fail ho to ye show ho) -->
+            <div class="logo-text">
+            <div class="main">STYLISH STITCHING</div>
+            <div class="sub">fashion Store</div>
+            </div>
+              </div>
+            <!-- Dashboard Options -->
+            <div id="dashboardView">
+                <h2>Welcome to Stylish Stitching! </h2>
+                <div class="options-container">
+                    <div class="option-box" onclick="showOnlineShopping()">
+                        <h3>️ Online Shopping</h3>
+                    </div>
+                    <div class="option-box" onclick="showDropshipping()">
+                        <h3> Dropshipping</h3>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Online Shopping View -->
+            <div id="onlineShoppingView" class="hidden">
+                <button class="btn back-btn" onclick="backToDashboard()">← Back to Dashboard</button>
+                <h2>Shop by Category</h2>
+                
+                <!-- Main Categories (4+2+3+3) -->
+                <div class="main-categories">
+                    <div class="main-cat-card" onclick="showSubCategory('babyGirl')">
+                        <h3> Baby Girl's</h3>
+                        <div class="count-badge">4 Types • 20+ Designs</div>
+                    </div>
+                    <div class="main-cat-card" onclick="showSubCategory('babyBoy')">
+                        <h3> Baby Boy's</h3>
+                        <div class="count-badge">2 Types • 20+ Designs</div>
+                    </div>
+                    <div class="main-cat-card" onclick="showSubCategory('girlsWear')">
+                        <h3> Girls Wear</h3>
+                        <div class="count-badge">3 Types • 20+ Designs</div>
+                    </div>
+                    <div class="main-cat-card" onclick="showSubCategory('boysWear')">
+                        <h3> Boys Wear</h3>
+                        <div class="count-badge">3 Types • 20+ Designs</div>
+                    </div>
+                </div>
+
+                <!-- Baby Girl's Outfits (4 types) -->
+                <div id="babyGirlSection" class="hidden">
+                    <button class="btn back-btn" onclick="backToCategories()">← Back to Categories</button>
+                    <h3> Baby Girl's Collection (4 Types)</h3>
+                    <div class="category-grid" id="babyGirlContainer"></div>
+                </div>
+
+                <!-- Baby Boy's Outfits (2 types) -->
+                <div id="babyBoySection" class="hidden">
+                    <button class="btn back-btn" onclick="backToCategories()">← Back to Categories</button>
+                    <h3> Baby Boy's Collection (2 Types)</h3>
+                    <div class="category-grid" id="babyBoyContainer"></div>
+                </div>
+
+                <!-- Girls Wear (3 types) -->
+                <div id="girlsWearSection" class="hidden">
+                    <button class="btn back-btn" onclick="backToCategories()">← Back to Categories</button>
+                    <h3> Girls Wear Collection (3 Types)</h3>
+                    <div class="category-grid" id="girlsWearContainer"></div>
+                </div>
+
+                <!-- Boys Wear (3 types) -->
+                <div id="boysWearSection" class="hidden">
+                    <button class="btn back-btn" onclick="backToCategories()">← Back to Categories</button>
+                    <h3> Boys Wear Collection (3 Types)</h3>
+                    <div class="category-grid" id="boysWearContainer"></div>
+                </div>
+            </div>
+
+            <!-- Dropshipping View -->
+            <div id="dropshippingView" class="hidden">
+                <button class="btn back-btn" onclick="backToDashboard()">← Back to Dashboard</button>
+                <h2>Dropshipping Program</h2>
+                <div class="info-box">
+                    <h3> Dropshipping Partnership</h3>
+                    <p><strong> How It Works:</strong></p>
+                    <p>1. Select products from our catalog</p>
+                    <p>2. We ship directly to your customers with your branding</p>
+                    <p>3. Minimum Order: PKR 15,000</p>
+                    <p>4. Profit Margin: 25% on each sale</p>
+                    <p>5. Delivery: 3-5 working days</p>
+                    <p>6. Payment: Weekly settlement</p>
+                    <button class="btn" style="margin-top: 20px;" onclick="alert('Dropshipping application sent! We will contact you soon.')">Apply Now</button>
+                </div>
+            </div>
+
+          <!-- Help Centre with Dropdown & Search -->
+<div class="help-centre">
+    <h3> Help Centre</h3>
+    
+    <!-- Search and Dropdown together - EK HI DIV MEIN -->
+    <div class="input-group">
+        <label>Search or select your problem:</label>
+       
+        <select id="problemDropdown" class="dropdown" onchange="getSolutionFromDropdown()">
+            <option value="">-- Select a problem --</option>
+            <option value="order">📦 Order Status</option>
+            <option value="return">🔄 Return/Refund</option>
+            <option value="size">📏 Size Issue</option>
+            <option value="payment">💳 Payment Problem</option>
+            <option value="delivery">🚚 Delivery Status</option>
+            <option value="complaint">🛡️ Complaint</option>
+            <option value="product">👕 Product Quality</option>
+            <option value="exchange">🔄 Exchange</option>
+            <option value="cancel">❌ Cancel Order</option>
+            <option value="track">📍 Track Order</option>
+            <option value="price">💰 Price Issue</option>
+            <option value="stock">📦 Out of Stock</option>
+            <option value="wrong">⚠️ Wrong Product</option>
+            <option value="damage">💔 Damaged Product</option>
+            <option value="offer">🎁 Offers/Discount</option>
+        </select>
+    </div>
+
+    <!-- Search Results (appears like dropdown) -->
+    <div id="searchResults" class="search-results"></div>
+
+    <!-- Solution Display -->
+    <div id="solutionDisplay" class="solution-box hidden"></div>
+</div>
+        </div>
+    </div>
+       
+
+    <!-- Payment Modal -->
+    <div id="paymentModal" class="modal">
+        <div class="modal-content">
+            <h2 id="modalProductTitle">Complete Your Order</h2>
+            <p id="modalProductPrice" class="price"></p>
+            <p>Selected Size: <span id="selectedSizeDisplay">Not selected</span></p>
+            
+            <div class="input-group">
+                <label>Mobile Number <span class="required">*Required</span></label>
+                <input type="tel" id="mobileNumber" placeholder="03XX-XXXXXXX" required>
+            </div>
+
+            <div class="payment-option">
+                <button class="btn" onclick="showDeliveryInfo('cod')">💵 Cash on Delivery</button>
+                <button class="btn btn-outline" onclick="showOnlineMethods()">💳 Online Payment</button>
+            </div>
+
+            <div id="onlineMethodsSection" class="hidden">
+                <p>Select Payment Method:</p>
+                <div class="online-methods">
+                    <div class="online-method-btn" onclick="selectOnlineMethod('JazzCash')">JazzCash</div>
+                    <div class="online-method-btn" onclick="selectOnlineMethod('EasyPaisa')">EasyPaisa</div>
+                    <div class="online-method-btn" onclick="selectOnlineMethod('PayPal')">PayPal</div>
+                </div>
+            </div>
+
+            <div id="deliveryInfo" class="hidden info-box" style="margin-top: 20px;">
+                <p> Our delivery boy will contact you soon!</p>
+            </div>
+
+            <button class="btn back-btn" onclick="closeModal()">Cancel</button>
+        </div>
+    </div>
+
+    <script>
+        // All problems and their solutions in English
+        const problemSolutions = {
+            order: {
+                title: " Order Status",
+                solution: "Please WhatsApp your order number to 0300-1234567. You will get an update within 1 hour."
+            },
+            return: {
+                title: " Return/Refund",
+                solution: "Return policy: You can return items within 7 days. Product must be in original condition. Refund will be processed within 3-5 working days."
+            },
+            size: {
+                title: " Size Issue",
+                solution: "Size guide: Baby (0-24M), Kids (2-12Y), Adult (S-XL). Check our size chart for exact measurements. Free exchange available."
+            },
+            payment: {
+                title: " Payment Problem",
+                solution: "Online payment: We accept JazzCash, EasyPaisa and PayPal. Cash on delivery is also available. If payment fails, refund within 24 hours."
+            },
+            delivery: {
+                title: " Delivery Status",
+                solution: "Delivery: 3-5 working days. Tracking ID will be sent via SMS within 24 hours of order. Free shipping on orders above PKR 2000."
+            },
+            complaint: {
+                title: "️ Complaint",
+                solution: "Please share your issue in detail. We will resolve it within 2 hours. Call: 0300-1234567 or email: support@stylishstitching.com"
+            },
+            product: {
+                title: " Product Quality",
+                solution: "All our products are premium quality. If there is any defect, please complain within 48 hours. Free replacement."
+            },
+            exchange: {
+                title: " Exchange",
+                solution: "Exchange policy: You can exchange within 7 days. Product must be unworn. Delivery charges Rs. 150."
+            },
+            cancel: {
+                title: "Cancel Order",
+                solution: "Order cancellation: Free cancellation within 24 hours. After that, cancellation charges may apply."
+            },
+            track: {
+                title: "Track Order",
+                solution: "To track your order, send your order number via SMS to 0300-1234567. Or visit our 'Track Order' section on the website."
+            },
+            price: {
+                title: "Price Issue",
+                solution: "Price match guarantee: If you find a lower price on any other website, we will match it. Report within 24 hours."
+            },
+            stock: {
+                title: " Out of Stock",
+                solution: "Out of stock items are restocked within 2-3 weeks. You can click the 'Notify Me' button."
+            },
+            wrong: {
+                title: "⚠️ Wrong Product",
+                solution: "If you received the wrong product, we will send a replacement within 24 hours. Free pickup."
+            },
+            damage: {
+                title: "Damaged Product",
+                solution: "Please WhatsApp photos of the damaged product to us. Replacement or refund within 24 hours."
+            },
+            offer: {
+                title: " Offers/Discount",
+                solution: "Current offers: 10% off on first order, 15% off on 2 items, 20% off on 3+ items. Festive season discounts ongoing!"
+            }
+        };
+
+        // Global variables
+        let currentSelectedSize = 'Not selected';
+        let currentProduct = '';
+        let currentPrice = '';
+        let selectedOnlineMethod = '';
+
+        // Product data generator with REAL IMAGES
+        function generateProducts(type, count = 20) {
+            const products = [];
+            const prices = [1299, 1499, 1699, 1899, 1999, 2199, 2399, 2499, 2699, 2799];
+            
+            // REAL IMAGES (Working URLs)
+            const babyGirlUrls = [
+                'https://www.fayonkids.com/cdn/shop/files/manufactured-by-fayon-kids-noida-u-p-off-white-butterfly-gown-41152755859712.jpg?v=1756715254&width=533',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHbKvVxxBK09gPt1zaBmBjpGD3FGdY9Ugc7g&s',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGzLwKFvuqr_iBD2gwxdzhS8HsXY0Cc48x-w&s',
+                'https://i.pinimg.com/236x/94/df/31/94df311778e0c0e6078f680deef6663f.jpg',
+                'https://www.shirtrangistore.com/cdn/shop/files/Pinkyfrock.jpg?v=1752475531',
+                'https://www.nameerabyfarooq.com/cdn/shop/products/Designer_Baby_Girl_Embroidered_Black_Frock_with_Gharara_Dress_1080x.jpg?v=1556307778',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1LX0SqvWLqmSnngI9eNQCCAVE22O1LyhrEg&s',
+                'https://i.pinimg.com/originals/c7/15/82/c715823678c8e4b4e1b750220f0eeb38.jpg',
+                'https://image.made-in-china.com/2f0j00hyRViKfGrwbn/Children-Apparel-Baby-Wear-Girls-Party-Garment-Wedding-Dress-Ball-Gown-Princess-Frock-Sweet-Cake-Dress.webp',
+                'https://image.made-in-china.com/202f0j00oQibTWSrEmqA/Cute-Little-Baby-Clothes-Sequin-Embroidery-Girls-Party-Garment-Wedding-Dress-Princess-High-Quality-Fluffy-Dress.jpg',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW9Q24r_yaO4woGYSRZWH3le7u4cJRgEeBOg&s',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdbc4TuyN-KUsf16uK4B0FZaKssW81tms8Gw&s',
+                'https://static-01.daraz.pk/p/fbcd42b6ccd8810d2c4d436b4f965aaf.jpg',
+                'https://i.etsystatic.com/18878230/r/il/9a5d67/6069453288/il_fullxfull.6069453288_qyyq.jpg',
+                'https://www.atun.in/wp-content/uploads/2023/10/candy-cream.jpg',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS79novnnjR4LKx0qfM4qeGlj2UyjU8xRXJjA&s',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtQaIewUf2NXKs5uwUJQZSJIXkH654oOJJrA&s',
+                'https://ae01.alicdn.com/kf/S5f4ebde3a167401abafe9812246a1c1bo.jpg',
+                'https://img.joomcdn.net/1f0c33a1ab81e810f99d02af8d15ada8f6470f93_original.jpeg',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNF0g6MRJkqCJottaC_sS2wfNMimtjlgUAww&s'
+             ];
+            
+            const babyBoyUrls = [
+                 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtftl9Irx6ZFUzvdu3UVTGveDpE_XE0yR4-g&s',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxjCmbx03A3Ot8MDpAmvZIb1gqIcBfqRIRKg&s',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC9cxxKcXeQkqhnAu5xd5wYG2g10Cwkn_FAQ&s',
+                'https://babynmeindia.com/cdn/shop/files/DSC9347copy.jpg',
+                'https://cggkids.com/cdn/shop/files/DSC_6009_7eed8819-e26a-436c-aa73-ff2d5748abde.jpg?v=1762019953',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI3ELuG1vMDzn3P6A-NIfqEjv1IqZfy31AtQ&s',
+                'https://images.meesho.com/images/products/447122917/dt8rx_512.webp?width=512',
+                'https://www.tibertaber.com/cdn/shop/products/TTB22_068_2.jpg?v=1707979415&width=500',
+                'https://m.media-amazon.com/images/I/818+6EMQHPL._AC_UY1100_.jpg',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzq-GBWworKeV_iMe7gXTo8C0MtV3OjTvwBQ&s',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThjD9AZbEESECSLT2QFOW9YQX2UO7YHR12Vw&s',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnd3TvaRbt4YsaR54b6g7WLrUYF-FWZyYz4Q&s'
+            ];
+            
+            const girlsUrls = [
+                'https://img.kwcdn.com/product/fancy/52532e54-2d9e-4720-8469-3ed60577694b.jpg?imageMogr2/auto-orient%7CimageView2/2/w/800/q/70/format/webp',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPZsufIkMTIgAhvfiuU4ESm-lHFfQsdmlA2g&s',
+                'https://ellena.pk/cdn/shop/files/5G1-80-349Y.webp?v=1737983127',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFYJad8gcE8NXJMSCWzTzKfHJpgUSixc6-SQ&s',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQToO_rPwAFnWzUn39sVVS3EMDEvc4vbUJQA&s',
+                'https://i.pinimg.com/736x/d8/70/e8/d870e849cdb36955c05ffe6cf8c238aa.jpg',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBJkv1EXa15FSDkP0-Pf-Q38AkDFDBfC5ynA&s',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP3qfOHmg9RiatL7w3mSvhqVbE0nGN-vaZ5g&s',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvJaDET2KlfEQKpY7eCtNWM9KfwtS4h_sBgA&s',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRExJOp9MkU1GF4wIYEo1mj6cVJY1o0tu81w&s',
+                'https://cdn.shopify.com/s/files/1/1732/6543/files/HeavyPistachioLehengaGownforIndianBridalWear_1800x1800_b66f3882-478a-45cd-856a-f8cb79ca7606_480x480.webp?v=1698702123',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS00XJLNR_5UkGGUKAbOvV1XVxESQO5JZSwPA&s',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWGeQVuYJ9gkpngeqtSpp2XGb8tj04ldkMOw&s',
+                'https://zuriador.com/cdn/shop/products/Afrin1.jpg?v=1596455070&width=800',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbHDrg_XRCk-DwDzbZmZa219fBDO211d2WsA&s',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ23HOxb61aE4vP924pYE-s-ZzxxVDpcyklTg&s',
+                'https://www.nameerabyfarooq.com/cdn/shop/products/EmbroideredChiffonSalwarKameezPakistaniWeddingDress_620x.jpg?v=1670251763',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg-CdtyrEybUqFBxe0rlQw9eFBPZr1Pmsfsg&s',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN1h8qWtmkegln1YBM6bUaXvvRJijIBjmr4w&s'
+            ];
+            
+            const boysUrls = [
+               'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREyoYuVnKssPDKpflcD9S38xsYGHyZu-DCQQ&s',
+               'https://i0.wp.com/zaloramalaysiablog.wpcomstaging.com/wp-content/uploads/2025/05/Baggy-pants-02.jpeg?resize=696%2C1024&ssl=1',
+               'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8MuTTouBbt67l_q0S3zjNrCxHEH5E93wltA&s',
+               'https://i.pinimg.com/736x/df/4b/49/df4b490e778aac97bbff31fb19c4312a.jpg',
+               'https://i.pinimg.com/736x/1d/a5/5a/1da55a48491da1fc51cec0ffeb1e8338.jpg',
+               'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu0QNPbtIoF6lN44UWg_196sxG8SfyUC5Prg&s',
+               'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKoEt_b26LpAVLtYqlCD6R4taqtfT5oz1jkA&s',
+               'https://i.pinimg.com/736x/67/9c/1b/679c1bb523aeb7eb3c69413e3cc09b09.jpg',
+               'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdu_yLAf-ah04D3FijRxq4px_PGimNoSnMeQ&s',
+               'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdrsv74gTf4QvcmeVubop3CUC5e98tUFdpAg&s',
+               'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA843zwijBdjJpgZtP7f568BWjkID0mR1rQQ&s',
+               'https://i.pinimg.com/736x/83/2a/b3/832ab3199ed36d6179e98719e9bf6f62.jpg',
+               'https://img4.dhresource.com/webp/m/0x0/f3/albu/jc/j/16/05a24acf-6e92-4ab2-b22b-d53be2e270e0.jpg',
+               'https://img4.dhresource.com/webp/m/0x0/f3/albu/km/l/08/b5d7fa41-b593-464a-a401-9b00971e5f31.jpg',
+               'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu-wChOHg1LTIu_5nojj5Iw0Zssxi_YHEngw&s',
+               'https://thestreetsofseoul.com/cdn/shop/products/Loose-Fit-Skater-Jeans-thestreetsofseoul-korean-street-style-minimal-streetwear-k-style-kstyle-mens-affordable-clothing-14.jpg?v=1639504863&width=1920',
+               'https://cdn.shopify.com/s/files/1/2608/0936/files/O1CN01qVGjIp1vhwJI923xF__3571796205.jpg?v=1644483547',
+               'https://cdn.shopify.com/s/files/1/2608/0936/files/O1CN01hp9dRL1vhwHYaYe7D__3571796205.jpg',
+               'https://i.pinimg.com/736x/d5/ef/4d/d5ef4d840cddaf5a1d4a3d921a4a6fd3.jpg'
+              
+            ];
+             // Decide which images to use based on type
+            let imageSet = [];
+            if (type.includes('Baby Girl')) {
+                imageSet = babyGirlUrls;
+            } else if (type.includes('Baby Boy')) {
+                imageSet = babyBoyUrls;
+            } else if (type.includes('Girls')) {
+                imageSet = girlsUrls;
+            } else if (type.includes('Boys')) {
+                imageSet = boysUrls;
+            } else {
+                imageSet = ['https://via.placeholder.com/300x200/1e3a5f/ffffff?text=Dress'];
+            } 
+
+            const sizes = {
+                baby: ['0-3M', '3-6M', '6-9M', '9-12M', '12-18M', '18-24M'],
+                kids: ['2-3Y', '4-5Y', '6-7Y', '8-9Y', '10-11Y', '12-13Y'],
+                regular: ['XS', 'S', 'M', 'L', 'XL', 'XXL']
+            };
+
+            let sizeSet = sizes.baby;
+            if (type.includes('Girl') || type.includes('Boy')) {
+                sizeSet = type.includes('Baby') ? sizes.baby : sizes.kids;
+            }
+
+            for(let i = 1; i <= count; i++) {
+                // Har design ke liye alag image (cycle through images)
+                const imageIndex = (i - 1) % imageSet.length;
+                
+                products.push({
+                    id: `${type}-${i}`,
+                    name: `${type} Design ${i}`,
+                    price: prices[Math.floor(Math.random() * prices.length)],
+                    sizes: [...sizeSet],
+                    image: imageSet[imageIndex]
+                });
+            }
+            return products;
+        }
+
+        // Initialize all sections with products
+        function initializeProducts() {
+            // Clear existing products first
+            document.getElementById('babyGirlContainer').innerHTML = '';
+            document.getElementById('babyBoyContainer').innerHTML = '';
+            document.getElementById('girlsWearContainer').innerHTML = '';
+            document.getElementById('boysWearContainer').innerHTML = '';
+
+            // Baby Girl (4 types)
+            const babyGirlTypes = ['Frock Set', 'Party Dress', 'Winter Suit', 'Casual Wear'];
+            babyGirlTypes.forEach(type => {
+                const products = generateProducts(`Baby Girl ${type}`, 5); // Reduced count for better performance
+                displayProducts('babyGirlContainer', products);
+            });
+
+            // Baby Boy (2 types)
+            const babyBoyTypes = ['pajama', 'Casual Suit'];
+            babyBoyTypes.forEach(type => {
+                const products = generateProducts(`Baby Boy ${type}`, 5);
+                displayProducts('babyBoyContainer', products);
+            });
+
+            // Girls Wear (3 types)
+            const girlsTypes = ['Frocks', 'Shalwar Kameez', 'Lehenga'];
+            girlsTypes.forEach(type => {
+                const products = generateProducts(`Girls ${type}`, 5);
+                displayProducts('girlsWearContainer', products);
+            });
+
+            // Boys Wear (3 types)
+            const boysTypes = ['baggy paints', 'shirts', 'casual outfit'];
+            boysTypes.forEach(type => {
+                const products = generateProducts(`Boys ${type}`, 5);
+                displayProducts('boysWearContainer', products);
+            });
+        }
+
+        function displayProducts(containerId, products) {
+            const container = document.getElementById(containerId);
+            products.forEach(product => {
+                const card = document.createElement('div');
+                card.className = 'category-card';
+                
+                let sizesHTML = '';
+                product.sizes.forEach(size => {
+                    sizesHTML += `<span class="size-badge" onclick="selectSize(this, '${product.id}')">${size}</span>`;
+                });
+
+                card.innerHTML = `
+                    <h4>${product.name}</h4>
+                    <div class="product-img">
+                        <img src="${product.image}" 
+                             alt="${product.name}"
+                             style="width:100%; height:100%; object-fit:cover; border-radius:20px;"
+                             onerror="this.src='https://via.placeholder.com/300x200/1e3a5f/ffffff?text=Image+Not+Found'">
+                    </div>
+                    <p class="product-detail">Premium quality fabric</p>
+                    <div class="size-options">${sizesHTML}</div>
+                    <p class="price">PKR ${product.price}</p>
+                    <button class="btn" onclick="openPaymentModal('${product.name}', 'PKR ${product.price}')">Order Now</button>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        // Login Function
+        function login() {
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+            if (username.trim() !== '' && password.trim() !== '') {
+                document.getElementById('loginSection').classList.add('hidden');
+                document.getElementById('mainApp').classList.remove('hidden');
+                initializeProducts();
+            } else {
+                alert('Please enter any username and password for demo.');
+            }
+        }
+
+        // Logout
+        function logout() {
+            document.getElementById('mainApp').classList.add('hidden');
+            document.getElementById('loginSection').classList.remove('hidden');
+            document.getElementById('username').value = '';
+            document.getElementById('password').value = '';
+            backToDashboard();
+        }
+
+        // Show Online Shopping
+        function showOnlineShopping() {
+            document.getElementById('dashboardView').classList.add('hidden');
+            document.getElementById('onlineShoppingView').classList.remove('hidden');
+            document.getElementById('dropshippingView').classList.add('hidden');
+        }
+
+        // Show Dropshipping
+        function showDropshipping() {
+            document.getElementById('dashboardView').classList.add('hidden');
+            document.getElementById('dropshippingView').classList.remove('hidden');
+            document.getElementById('onlineShoppingView').classList.add('hidden');
+        }
+
+        // Back to Dashboard
+        function backToDashboard() {
+            document.getElementById('dashboardView').classList.remove('hidden');
+            document.getElementById('onlineShoppingView').classList.add('hidden');
+            document.getElementById('dropshippingView').classList.add('hidden');
+            hideAllSections();
+        }
+
+        function hideAllSections() {
+            document.getElementById('babyGirlSection').classList.add('hidden');
+            document.getElementById('babyBoySection').classList.add('hidden');
+            document.getElementById('girlsWearSection').classList.add('hidden');
+            document.getElementById('boysWearSection').classList.add('hidden');
+        }
+
+        function showSubCategory(category) {
+            hideAllSections();
+            document.getElementById(category + 'Section').classList.remove('hidden');
+        }
+
+        function backToCategories() {
+            hideAllSections();
+        }
+
+        // Size selection
+        function selectSize(element, productId) {
+            let parent = element.parentNode;
+            let siblings = parent.children;
+            for (let i = 0; i < siblings.length; i++) {
+                siblings[i].classList.remove('selected');
+            }
+            element.classList.add('selected');
+            currentSelectedSize = element.innerText;
+        }
+
+        // Payment functions
+        function openPaymentModal(product, price) {
+            if (currentSelectedSize === 'Not selected') {
+                alert('Please select a size first!');
+                return;
+            }
+            currentProduct = product;
+            currentPrice = price;
+            document.getElementById('modalProductTitle').innerText = 'Order: ' + product;
+            document.getElementById('modalProductPrice').innerText = price;
+            document.getElementById('selectedSizeDisplay').innerText = currentSelectedSize;
+            document.getElementById('paymentModal').style.display = 'flex';
+            document.getElementById('deliveryInfo').classList.add('hidden');
+            document.getElementById('onlineMethodsSection').classList.add('hidden');
+        }
+
+        function showDeliveryInfo(method) {
+            const mobile = document.getElementById('mobileNumber').value;
+            if (!mobile) {
+                alert('Please enter your mobile number!');
+                return;
+            }
+            if (mobile.length < 10) {
+                alert('Please enter a valid mobile number!');
+                return;
+            }
+
+            if (method === 'cod') {
+                document.getElementById('deliveryInfo').classList.remove('hidden');
+                document.getElementById('deliveryInfo').innerHTML = '<p>✅ Our delivery boy will contact you soon at ' + mobile + '!</p>';
+                setTimeout(() => {
+                    alert(`Order placed!\nProduct: ${currentProduct}\nMobile: ${mobile}\nDelivery boy will contact you soon.`);
+                    closeModal();
+                }, 1500);
+            }
+        }
+
+        function showOnlineMethods() {
+            document.getElementById('onlineMethodsSection').classList.remove('hidden');
+        }
+
+        function selectOnlineMethod(method) {
+            selectedOnlineMethod = method;
+            const mobile = document.getElementById('mobileNumber').value;
+            if (!mobile) {
+                alert('Please enter your mobile number!');
+                return;
+            }
+            alert(`Redirecting to ${method} payment gateway...\nProduct: ${currentProduct}\nMobile: ${mobile}`);
+            closeModal();
+        }
+
+        function closeModal() {
+            document.getElementById('paymentModal').style.display = 'none';
+            document.getElementById('mobileNumber').value = '';
+            currentSelectedSize = 'Not selected';
+            selectedOnlineMethod = '';
+        }
+
+        // Search function for Help Centre
+        function searchProblems() {
+            const searchText = document.getElementById('problemSearch').value.toLowerCase();
+            const resultsDiv = document.getElementById('searchResults');
+            
+            if (searchText.length < 2) {
+                resultsDiv.classList.remove('show');
+                return;
+            }
+
+            let html = '';
+            let count = 0;
+
+            for (let key in problemSolutions) {
+                const problem = problemSolutions[key];
+                if (problem.title.toLowerCase().includes(searchText) || 
+                    problem.solution.toLowerCase().includes(searchText)) {
+                    html += `<div class="search-result-item" onclick="selectProblem('${key}')">${problem.title}</div>`;
+                    count++;
+                }
+            }
+
+            if (count > 0) {
+                resultsDiv.innerHTML = html;
+                resultsDiv.classList.add('show');
+            } else {
+                resultsDiv.innerHTML = '<div class="search-result-item">No matching problems found</div>';
+                resultsDiv.classList.add('show');
+            }
+        }
+
+        // Select problem from search results
+        function selectProblem(key) {
+            const problem = problemSolutions[key];
+            document.getElementById('problemSearch').value = problem.title;
+            document.getElementById('searchResults').classList.remove('show');
+            showSolution(problem);
+        }
+
+        // Get solution from dropdown
+        function getSolutionFromDropdown() {
+            const dropdown = document.getElementById('problemDropdown');
+            const selectedValue = dropdown.value;
+            
+            if (selectedValue) {
+                const problem = problemSolutions[selectedValue];
+                showSolution(problem);
+            }
+        }
+
+        // Show solution in Help Centre
+        function showSolution(problem) {
+            const solutionDiv = document.getElementById('solutionDisplay');
+            solutionDiv.classList.remove('hidden');
+            solutionDiv.innerHTML = `<strong>🤖 ${problem.title}:</strong> ${problem.solution}`;
+            
+            // Smooth scroll to solution
+            solutionDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        // Close search results when clicking outside
+        document.addEventListener('click', function(event) {
+            const searchInput = document.getElementById('problemSearch');
+            const searchResults = document.getElementById('searchResults');
+            
+            if (searchInput && searchResults) {
+                if (event.target !== searchInput && !searchResults.contains(event.target)) {
+                    searchResults.classList.remove('show');
+                }
+            }
+        });
+
+        // Close modal on outside click
+        window.onclick = function(event) {
+            let modal = document.getElementById('paymentModal');
+            if (event.target == modal) {
+                closeModal();
+            }
+        }
+    </script>
+</body>
+</html>
